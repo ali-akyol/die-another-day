@@ -1,0 +1,137 @@
+{
+  "n_rows": 10000,
+  "train": 8000,
+  "test": 2000,
+  "selected": "KNN",
+  "threshold": 0.5700000000000001,
+  "cv": [
+    {
+      "Model": "KNN",
+      "CV ROC AUC": 0.9895041024766453,
+      "Best parameters": "{'model__n_neighbors': 21, 'model__weights': 'distance'}"
+    },
+    {
+      "Model": "Gaussian NB",
+      "CV ROC AUC": 0.9178282455043298,
+      "Best parameters": "{'var_smoothing': 1e-05}"
+    },
+    {
+      "Model": "Logistic regression",
+      "CV ROC AUC": 0.8806488797933285,
+      "Best parameters": "{'model__C': 0.01}"
+    }
+  ],
+  "test_results": [
+    {
+      "Model": "Gaussian NB",
+      "Accuracy": 0.8455,
+      "Precision": 0.8483412322274881,
+      "Recall": 0.798216276477146,
+      "F1": 0.8225157955198162,
+      "ROC AUC": 0.9255087220320379
+    },
+    {
+      "Model": "Logistic regression",
+      "Accuracy": 0.8165,
+      "Precision": 0.8011363636363636,
+      "Recall": 0.7859531772575251,
+      "F1": 0.7934721440630276,
+      "ROC AUC": 0.8899959672161966
+    },
+    {
+      "Model": "KNN",
+      "Accuracy": 0.9325,
+      "Precision": 0.9715346534653465,
+      "Recall": 0.875139353400223,
+      "F1": 0.9208211143695014,
+      "ROC AUC": 0.9902829114071181
+    }
+  ],
+  "cm_default": [
+    [
+      1080,
+      23
+    ],
+    [
+      112,
+      785
+    ]
+  ],
+  "cm_selected": [
+    [
+      1094,
+      9
+    ],
+    [
+      170,
+      727
+    ]
+  ],
+  "threshold_test": {
+    "Accuracy": 0.9105,
+    "Precision": 0.9877717391304348,
+    "Recall": 0.810479375696767,
+    "F1": 0.8903857930189835,
+    "ROC AUC": 0.9902829114071181
+  },
+  "sensitivity_original": {
+    "Accuracy": 0.9321608040201005,
+    "Precision": 0.9713574097135741,
+    "Recall": 0.874439461883408,
+    "F1": 0.9203539823008849,
+    "ROC AUC": 0.9902339761653884
+  },
+  "sensitivity_refit": {
+    "Accuracy": 0.9311557788944723,
+    "Precision": 0.9712858926342073,
+    "Recall": 0.8721973094170403,
+    "F1": 0.9190785587714116,
+    "ROC AUC": 0.990164547036193
+  },
+  "removed_train": 49,
+  "removed_test": 10,
+  "coefficients": [
+    {
+      "Feature": "Exercise_Frequency",
+      "Coefficient": 0.006120211144149214
+    },
+    {
+      "Feature": "Alcohol_Units",
+      "Coefficient": 0.016085218062711615
+    },
+    {
+      "Feature": "Smoker",
+      "Coefficient": 0.2910983202652803
+    },
+    {
+      "Feature": "Age",
+      "Coefficient": 0.35546240217176944
+    },
+    {
+      "Feature": "Family_History",
+      "Coefficient": 0.5198764387309389
+    },
+    {
+      "Feature": "Blood_Pressure",
+      "Coefficient": 0.5705286257094973
+    },
+    {
+      "Feature": "Diabetic",
+      "Coefficient": 0.6333047149538632
+    },
+    {
+      "Feature": "Cholesterol",
+      "Coefficient": 1.4879164352270513
+    }
+  ],
+  "rule_mismatch": 0,
+  "bootstrap_auc": [
+    0.987480529973984,
+    0.992774570833751
+  ],
+  "bootstrap_recall": [
+    0.8517569878886868,
+    0.8960005900896004
+  ],
+  "bootstrap_replicates": 1000
+}
